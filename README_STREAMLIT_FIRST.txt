@@ -1,0 +1,1 @@
+For Streamlit deployment, read STREAMLIT_DEPLOYMENT.md. Deploy streamlit_app.py on Streamlit Community Cloud. Run api_server.py on a separate Linux NVIDIA GPU machine. The pretrained checkpoints are not included in this source ZIP.
